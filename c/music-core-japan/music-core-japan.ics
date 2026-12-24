@@ -4,6 +4,26 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:쇼! 음악중심 인 재팬
 BEGIN:VEVENT
+UID:music-core-japan-open-20261226@fandom.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:예매 시작: 쇼! 음악중심 인 재팬
+DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:music-core-japan-close-20270103@fandom.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:예매 마감: 쇼! 음악중심 인 재팬
+DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:music-core-japan-day-20270313@fandom.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270313

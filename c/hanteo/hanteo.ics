@@ -9,10 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:한터뮤직어워즈
-DESCRIPTION:https://www.koreajoongangdaily.com/entertainment/hanteo-music
- -awards-to-return-in-january-along-with-new-threeday-music-industry-fest
- ival/12997124\n날짜는 바뀔 수 있어요. 공식 안내를 확인
- 하세요.
+DESCRIPTION:https://awards.hanteo.com\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

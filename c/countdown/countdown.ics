@@ -4,13 +4,23 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:카운트다운 판타지
 BEGIN:VEVENT
+UID:countdown-close-20261230@fandom.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:예매 마감: 카운트다운 판타지
+DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:countdown-day-20261231@fandom.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:카운트다운 판타지
-DESCRIPTION:https://www.mintpaper.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
