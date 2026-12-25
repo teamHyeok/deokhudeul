@@ -12,6 +12,11 @@ SUMMARY:예매 시작: 플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예매 시작: 플레이엑스포
+TRIGGER:PT9H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playx4-day-20270520@fandom.gadeul
@@ -22,5 +27,10 @@ SUMMARY:플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:플레이엑스포
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
