@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:퍼스트 뮤직 스테이션
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016908\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/first-music/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:퍼스트 뮤직 스테이션
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:퍼스트 뮤직 스테이션

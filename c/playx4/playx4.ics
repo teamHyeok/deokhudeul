@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:예매 시작: 플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:플레이엑스포
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:플레이엑스포

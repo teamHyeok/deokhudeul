@@ -10,7 +10,8 @@ DTSTART:20261229T050000Z
 DTEND:20261229T053000Z
 SUMMARY:예매 시작: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,17 +31,18 @@ DTSTART:20270116T080000Z
 DTEND:20270116T083000Z
 SUMMARY:예매 마감: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예매 마감: HLE 팬페스트
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예매 마감: HLE 팬페스트
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -50,8 +52,14 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HLE 팬페스트
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:HLE 팬페스트

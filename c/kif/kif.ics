@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:예매 마감: K-일러스트레이션페어 서울
 DESCRIPTION:https://k-illustrationfair.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/kif/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예매 마감: K-일러스트레이션페어 서울
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예매 마감: K-일러스트레이션페어 서울
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:K-일러스트레이션페어 서울
 DESCRIPTION:https://k-illustrationfair.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/kif/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K-일러스트레이션페어 서울
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:K-일러스트레이션페어 서울

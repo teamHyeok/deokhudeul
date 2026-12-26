@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270706
 SUMMARY:대구국제뮤지컬페스티벌
 DESCRIPTION:https://www.dimf.or.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ dimf/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:대구국제뮤지컬페스티벌
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:대구국제뮤지컬페스티벌

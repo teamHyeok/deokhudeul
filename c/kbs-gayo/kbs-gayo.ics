@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KBS 가요대축제
+BEGIN:VEVENT
+UID:kbs-gayo-look-2027@fandom.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:KBS 가요대축제 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.12.1에 예매를 시작했어요.\nhttp
+ s://program.kbs.co.kr/2tv/enter/musicbank/pc/index.html\n정리한 쪽: 
+ https://deokhudeul.com/c/kbs-gayo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KBS 가요대축제 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

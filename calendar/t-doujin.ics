@@ -5,122 +5,134 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 동인지 · 굿즈 행사 일정
 BEGIN:VEVENT
 UID:comiket-day-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-ilsan-day-20270109@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:코믹월드 일산
 DESCRIPTION:https://comicw.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/comi
+ c-ilsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-close-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270130T060000Z
 DTEND:20270130T063000Z
 SUMMARY:예매 마감: 디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-day-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-close-20270212@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:예매 마감: 일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:comic-suwon-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
-SUMMARY:코믹월드 수원
-DESCRIPTION:https://comicw.net/c/429\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:comic-suwon-day-20270213@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:코믹월드 수원
+DESCRIPTION:https://comicw.net/c/429\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ comic-suwon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-busan-day-20270227@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:부산 코믹월드
 DESCRIPTION:https://comicw.net/c/430\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ comic-busan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-day-20270424@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270725@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comiket-day-20270814@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

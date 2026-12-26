@@ -5,102 +5,112 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 일본 페스티벌과 덕후 행사
 BEGIN:VEVENT
 UID:music-core-japan-open-20261226@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:예매 시작: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comiket-day-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-close-20270103@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:예매 마감: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-day-20270313@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:animejapan-day-20270327@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270329
 SUMMARY:애니메재팬
 DESCRIPTION:https://anime-japan.jp/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ animejapan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270725@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comiket-day-20270814@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:summersonic-day-20270821@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:썸머소닉
 DESCRIPTION:https://www.summersonic.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/summersonic/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tgs-day-20270916@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270921
 SUMMARY:도쿄게임쇼
 DESCRIPTION:https://tgs.cesa.or.jp/2026/ko\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/tgs/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

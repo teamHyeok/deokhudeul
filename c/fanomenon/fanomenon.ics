@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271213
 SUMMARY:패노메논
 DESCRIPTION:https://www.korea.kr/news/policyNewsView.do?newsId=148969232\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://deokhudeul.com/c/fanomenon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:패노메논
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:패노메논

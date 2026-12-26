@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:예매 시작: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:예매 마감: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예매 마감: 쇼! 음악중심 인 재팬
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예매 마감: 쇼! 음악중심 인 재팬
@@ -40,8 +47,14 @@ DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:쇼! 음악중심 인 재팬
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:쇼! 음악중심 인 재팬

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:코믹마켓
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:코믹마켓
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:코믹마켓
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:코믹마켓

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:워터밤 부산
+BEGIN:VEVENT
+UID:waterbomb-busan-look-2026@fandom.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:워터밤 부산 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2025.12.29에 예매를 시작했어요.\nhtt
+ ps://www.waterbombfestival.com/\n정리한 쪽: https://deokhudeul.com/c
+ /waterbomb-busan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:워터밤 부산 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

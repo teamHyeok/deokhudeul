@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:덕후들 여름 페스티벌 일정
+BEGIN:VEVENT
+UID:wdjf-close-20270611@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270611T080000Z
+DTEND:20270611T083000Z
+SUMMARY:예매 마감: 월드디제이페스티벌
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wdjf-day-20270612@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:월드디제이페스티벌
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dimf-day-20270618@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270706
+SUMMARY:대구국제뮤지컬페스티벌
+DESCRIPTION:https://www.dimf.or.kr/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ dimf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waterbomb-close-20270723@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270723T080000Z
+DTEND:20270723T083000Z
+SUMMARY:예매 마감: 워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waterbomb-day-20270724@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summersonic-day-20270821@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:썸머소닉
+DESCRIPTION:https://www.summersonic.com/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/summersonic/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

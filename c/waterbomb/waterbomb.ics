@@ -4,14 +4,41 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:워터밤 서울
 BEGIN:VEVENT
+UID:waterbomb-close-20270723@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270723T080000Z
+DTEND:20270723T083000Z
+SUMMARY:예매 마감: 워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예매 마감: 워터밤 서울
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예매 마감: 워터밤 서울
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:waterbomb-day-20270724@fandom.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:워터밤 서울
 DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:워터밤 서울
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:워터밤 서울

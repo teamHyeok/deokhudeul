@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270329
 SUMMARY:애니메재팬
 DESCRIPTION:https://anime-japan.jp/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ animejapan/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:애니메재팬
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:애니메재팬

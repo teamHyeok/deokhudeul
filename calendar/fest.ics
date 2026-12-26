@@ -5,142 +5,178 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 페스티벌
 BEGIN:VEVENT
 UID:music-core-japan-open-20261226@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:예매 시작: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-jazz-close-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:예매 마감: 서울재즈페스티벌
 DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/seoul-jazz/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-close-20261230@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:예매 마감: 카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-day-20261231@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-close-20270103@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:예매 마감: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:first-music-day-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:퍼스트 뮤직 스테이션
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016908\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/first-music/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-day-20270313@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rapbeat-day-20270409@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:랩비트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016256\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/rapbeat/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-jazz-day-20270521@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:서울재즈페스티벌
 DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/seoul-jazz/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wdjf-close-20270611@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270611T080000Z
+DTEND:20270611T083000Z
+SUMMARY:예매 마감: 월드디제이페스티벌
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wdjf-day-20270612@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:월드디제이페스티벌
-DESCRIPTION:https://www.wdjfest.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dimf-day-20270618@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270706
 SUMMARY:대구국제뮤지컬페스티벌
 DESCRIPTION:https://www.dimf.or.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ dimf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waterbomb-close-20270723@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270723T080000Z
+DTEND:20270723T083000Z
+SUMMARY:예매 마감: 워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:waterbomb-day-20270724@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:워터밤 서울
 DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:summersonic-day-20270821@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:썸머소닉
 DESCRIPTION:https://www.summersonic.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/summersonic/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fanomenon-day-20271202@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271213
 SUMMARY:패노메논
 DESCRIPTION:https://www.korea.kr/news/policyNewsView.do?newsId=148969232\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://deokhudeul.com/c/fanomenon/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

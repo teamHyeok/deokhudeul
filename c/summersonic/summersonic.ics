@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:썸머소닉
 BEGIN:VEVENT
+UID:summersonic-look-2027@fandom.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:썸머소닉 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.2.10에 예매를 시작했어요.\nhttp
+ s://www.summersonic.com/\n정리한 쪽: https://deokhudeul.com/c/summer
+ sonic/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:썸머소닉 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:summersonic-day-20270821@fandom.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:썸머소닉
 DESCRIPTION:https://www.summersonic.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/summersonic/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:썸머소닉
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:썸머소닉

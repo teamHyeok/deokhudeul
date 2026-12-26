@@ -5,462 +5,530 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들
 BEGIN:VEVENT
 UID:music-core-japan-open-20261226@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:예매 시작: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-jazz-close-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:예매 마감: 서울재즈페스티벌
 DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/seoul-jazz/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comiket-day-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hle-fanfest-open-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261229T050000Z
 DTEND:20261229T053000Z
 SUMMARY:예매 시작: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-close-20261230@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:예매 마감: 카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-gayo-day-20261231@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MBC 가요대제전
 DESCRIPTION:https://program.imbc.com/2026gayo\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/mbc-gayo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-day-20261231@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-close-20270103@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:예매 마감: 쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:golden-disc-day-20270109@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:골든디스크어워즈
 DESCRIPTION:https://www.goldendisc.co.kr/ko/about\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/golden-disc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-ilsan-day-20270109@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:코믹월드 일산
 DESCRIPTION:https://comicw.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/comi
+ c-ilsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-awards-day-20270116@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:디 어워즈
 DESCRIPTION:https://d-awards.world/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ d-awards/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hle-fanfest-close-20270116@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270116T080000Z
 DTEND:20270116T083000Z
 SUMMARY:예매 마감: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hle-fanfest-day-20270117@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anisama-seoul-day-20270123@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:김치쿠라 x 아니사마 서울
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016535\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/anisama-seoul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kif-close-20270126@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:예매 마감: K-일러스트레이션페어 서울
 DESCRIPTION:https://k-illustrationfair.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/kif/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kif-day-20270128@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:K-일러스트레이션페어 서울
 DESCRIPTION:https://k-illustrationfair.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/kif/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanteo-day-20270129@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:한터뮤직어워즈
 DESCRIPTION:https://awards.hanteo.com\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/hanteo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:first-music-day-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:퍼스트 뮤직 스테이션
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016908\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/first-music/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-close-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270130T060000Z
 DTEND:20270130T063000Z
 SUMMARY:예매 마감: 디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-day-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-close-20270212@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:예매 마감: 일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-suwon-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:코믹월드 수원
 DESCRIPTION:https://comicw.net/c/429\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ comic-suwon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ilko-close-20270225@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:예매 마감: 일러스트코리아
 DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/ilko/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbn-kpop-day-20270226@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:MBN K-팝 뮤직 어워즈
 DESCRIPTION:https://v.daum.net/v/UtoI2EQ9OK?f=p\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/mbn-kpop/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ilko-day-20270226@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:일러스트코리아
 DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/ilko/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-busan-day-20270227@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:부산 코믹월드
 DESCRIPTION:https://comicw.net/c/430\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ comic-busan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-core-japan-day-20270313@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:쇼! 음악중심 인 재팬
 DESCRIPTION:https://program.imbc.com/musiccore\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/music-core-japan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:animejapan-day-20270327@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270329
 SUMMARY:애니메재팬
 DESCRIPTION:https://anime-japan.jp/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ animejapan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:playx4-open-20270401@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:예매 시작: 플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rapbeat-day-20270409@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:랩비트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016256\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/rapbeat/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ilko-day-20270423@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:일러스트코리아
 DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/ilko/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d-festa-day-20270424@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:디. 페스타
 DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
+ sta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:playx4-day-20270520@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-jazz-day-20270521@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:서울재즈페스티벌
 DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/seoul-jazz/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wdjf-close-20270611@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270611T080000Z
+DTEND:20270611T083000Z
+SUMMARY:예매 마감: 월드디제이페스티벌
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wdjf-day-20270612@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:월드디제이페스티벌
-DESCRIPTION:https://www.wdjfest.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dimf-day-20270618@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270706
 SUMMARY:대구국제뮤지컬페스티벌
 DESCRIPTION:https://www.dimf.or.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ dimf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waterbomb-close-20270723@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270723T080000Z
+DTEND:20270723T083000Z
+SUMMARY:예매 마감: 워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:waterbomb-day-20270724@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:워터밤 서울
 DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wonfes-day-20270725@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:원더페스티벌
 DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wonfes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comiket-day-20270814@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
 SUMMARY:코믹마켓
 DESCRIPTION:https://www.comiket.co.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/comiket/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:summersonic-day-20270821@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:썸머소닉
 DESCRIPTION:https://www.summersonic.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
+ m/c/summersonic/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ilko-day-20270903@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:일러스트코리아
 DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/ilko/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tgs-day-20270916@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270921
 SUMMARY:도쿄게임쇼
 DESCRIPTION:https://tgs.cesa.or.jp/2026/ko\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/tgs/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gstar-day-20271118@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271122
 SUMMARY:지스타
 DESCRIPTION:https://www.gstar.or.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ gstar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fanomenon-day-20271202@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271213
 SUMMARY:패노메논
 DESCRIPTION:https://www.korea.kr/news/policyNewsView.do?newsId=148969232\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://deokhudeul.com/c/fanomenon/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

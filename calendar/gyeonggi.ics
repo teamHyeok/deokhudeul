@@ -5,162 +5,200 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 경기 페스티벌과 덕후 행사
 BEGIN:VEVENT
 UID:hle-fanfest-open-20261229@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261229T050000Z
 DTEND:20261229T053000Z
 SUMMARY:예매 시작: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-close-20261230@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:예매 마감: 카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:countdown-day-20261231@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:카운트다운 판타지
 DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mbc-gayo-day-20261231@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MBC 가요대제전
 DESCRIPTION:https://program.imbc.com/2026gayo\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/mbc-gayo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-ilsan-day-20270109@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:코믹월드 일산
 DESCRIPTION:https://comicw.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/comi
+ c-ilsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hle-fanfest-close-20270116@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270116T080000Z
 DTEND:20270116T083000Z
 SUMMARY:예매 마감: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hle-fanfest-day-20270117@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanteo-day-20270129@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:한터뮤직어워즈
 DESCRIPTION:https://awards.hanteo.com\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com
+ /c/hanteo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:first-music-day-20270130@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:퍼스트 뮤직 스테이션
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26016908\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://deokhudeul.com/c/first-music/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-close-20270212@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:예매 마감: 일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:illustar-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:일러스타 페스
 DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
+ star/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:comic-suwon-day-20270213@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:코믹월드 수원
 DESCRIPTION:https://comicw.net/c/429\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
+ comic-suwon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:playx4-open-20270401@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:예매 시작: 플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:playx4-day-20270520@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:플레이엑스포
 DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/playx4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wdjf-close-20270611@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270611T080000Z
+DTEND:20270611T083000Z
+SUMMARY:예매 마감: 월드디제이페스티벌
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wdjf-day-20270612@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:월드디제이페스티벌
-DESCRIPTION:https://www.wdjfest.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
+ l.com/c/wdjf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waterbomb-close-20270723@fandom.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270723T080000Z
+DTEND:20270723T083000Z
+SUMMARY:예매 마감: 워터밤 서울
+DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:waterbomb-day-20270724@fandom.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:워터밤 서울
 DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:MBN K-팝 뮤직 어워즈
 DESCRIPTION:https://v.daum.net/v/UtoI2EQ9OK?f=p\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/mbn-kpop/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MBN K-팝 뮤직 어워즈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:MBN K-팝 뮤직 어워즈

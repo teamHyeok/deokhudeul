@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:이슬라이브 페스티벌
+BEGIN:VEVENT
+UID:isul-live-look-2027@fandom.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:이슬라이브 페스티벌 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.6에 예매를 시작했어요.\nhttps
+ ://nol.yanolja.com/ticket/products/26010722\n정리한 쪽: https://deok
+ hudeul.com/c/isul-live/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:이슬라이브 페스티벌 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

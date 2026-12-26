@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:아시안 팝 페스티벌
+BEGIN:VEVENT
+UID:asian-pop-look-2027@fandom.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:아시안 팝 페스티벌 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.2.20에 예매를 시작했어요.\nhttp
+ s://asianpopfestival.kr/\n정리한 쪽: https://deokhudeul.com/c/asian-
+ pop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아시안 팝 페스티벌 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
