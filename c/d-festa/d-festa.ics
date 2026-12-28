@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:디. 페스타
-DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
- sta/
+DESCRIPTION:양재 aT센터\nhttps://dongne.co/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/d-festa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -51,9 +51,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:디. 페스타
-DESCRIPTION:https://dongne.co/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/d-fe
- sta/
+DESCRIPTION:양재 aT센터\nhttps://dongne.co/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/d-festa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

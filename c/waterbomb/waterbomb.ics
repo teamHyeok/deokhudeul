@@ -30,9 +30,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 SUMMARY:워터밤 서울
-DESCRIPTION:https://www.waterbombfestival.com/ticket-seoul\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
- ps://deokhudeul.com/c/waterbomb/
+DESCRIPTION:고양 킨텍스\nhttps://www.waterbombfestival.com/ticket-se
+ oul\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://deokhudeul.com/c/waterbomb/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

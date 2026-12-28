@@ -24,9 +24,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270921
 SUMMARY:도쿄게임쇼
-DESCRIPTION:https://tgs.cesa.or.jp/2026/ko\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/tgs/
+DESCRIPTION:마쿠하리 메세\nhttps://tgs.cesa.or.jp/2026/ko\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://deokhudeul.com/c/tgs/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

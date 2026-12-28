@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:원더페스티벌
-DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/wonfes/
+DESCRIPTION:마쿠하리 메세\nhttps://wonfes.jp/specialsite/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://deokhudeul.com/c/wonfes/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:원더페스티벌
-DESCRIPTION:https://wonfes.jp/specialsite/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/wonfes/
+DESCRIPTION:마쿠하리 메세\nhttps://wonfes.jp/specialsite/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://deokhudeul.com/c/wonfes/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

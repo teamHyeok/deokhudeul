@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:일러스트코리아
-DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/ilko/
+DESCRIPTION:대구 엑스코\nhttps://illustrationkorea.co.kr/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://deokhudeul.com/c/ilko/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -51,9 +51,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:일러스트코리아
-DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/ilko/
+DESCRIPTION:수원메쎄\nhttps://illustrationkorea.co.kr/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/ilko/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -72,9 +72,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:일러스트코리아
-DESCRIPTION:https://illustrationkorea.co.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/ilko/
+DESCRIPTION:대전컨벤션센터\nhttps://illustrationkorea.co.kr/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://deokhudeul.com/c/ilko/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

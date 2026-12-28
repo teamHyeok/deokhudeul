@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:서울재즈페스티벌
-DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
- m/c/seoul-jazz/
+DESCRIPTION:올림픽공원\nhttps://www.seouljazz.co.kr/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/seoul-jazz/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

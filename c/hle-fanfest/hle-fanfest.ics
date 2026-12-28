@@ -8,19 +8,19 @@ UID:hle-fanfest-open-20261229@fandom.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART:20261229T050000Z
 DTEND:20261229T053000Z
-SUMMARY:예매 시작: HLE 팬페스트
+SUMMARY:팬클럽 선예매: HLE 팬페스트
 DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
  https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:예매 시작: HLE 팬페스트
+DESCRIPTION:팬클럽 선예매: HLE 팬페스트
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:예매 시작: HLE 팬페스트
+DESCRIPTION:팬클럽 선예매: HLE 팬페스트
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -51,9 +51,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:HLE 팬페스트
-DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://deokhudeul.com/c/hle-fanfest/
+DESCRIPTION:고양어울림누리\nhttps://nol.yanolja.com/ticket/product
+ s/26017885\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://deokhudeul.com/c/hle-fanfest/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

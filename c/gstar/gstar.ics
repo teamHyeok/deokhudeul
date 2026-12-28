@@ -24,9 +24,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271122
 SUMMARY:지스타
-DESCRIPTION:https://www.gstar.or.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/
- gstar/
+DESCRIPTION:벡스코\nhttps://www.gstar.or.kr/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
+ deul.com/c/gstar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

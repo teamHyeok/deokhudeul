@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:플레이엑스포
-DESCRIPTION:https://www.playx4.or.kr/b2c/kor/main\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
- khudeul.com/c/playx4/
+DESCRIPTION:고양 킨텍스\nhttps://www.playx4.or.kr/b2c/kor/main\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://deokhudeul.com/c/playx4/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

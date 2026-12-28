@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:일러스타 페스
-DESCRIPTION:https://illustar.net\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.com/c/illu
- star/
+DESCRIPTION:고양 킨텍스\nhttps://illustar.net\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deo
+ khudeul.com/c/illustar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

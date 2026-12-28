@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:MBN K-팝 뮤직 어워즈
-DESCRIPTION:https://v.daum.net/v/UtoI2EQ9OK?f=p\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
- deul.com/c/mbn-kpop/
+DESCRIPTION:KSPO DOME\nhttps://v.daum.net/v/UtoI2EQ9OK?f=p\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://deokhudeul.com/c/mbn-kpop/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

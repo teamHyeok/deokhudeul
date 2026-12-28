@@ -30,9 +30,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:월드디제이페스티벌
-DESCRIPTION:https://www.wdjfest.com/ticket\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeu
- l.com/c/wdjf/
+DESCRIPTION:과천 서울랜드\nhttps://www.wdjfest.com/ticket\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://deokhudeul.com/c/wdjf/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
