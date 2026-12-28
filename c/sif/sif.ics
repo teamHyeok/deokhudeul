@@ -4,18 +4,24 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:서울일러스트레이션페어
 BEGIN:VEVENT
-UID:sif-look-2027@fandom.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:서일페 새 날짜 나왔는지 보기
-DESCRIPTION:지난번에는 2026.7.30에 열렸어요.\nhttps://www.coex.
- co.kr/?p=62981\n정리한 쪽: https://deokhudeul.com/c/sif/
+UID:sif-day-20270729@fandom.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:서울일러스트레이션페어
+DESCRIPTION:코엑스 D홀\nhttps://pf.kakao.com/_Qnxhxcxd/114505817\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://deokhudeul.com/c/sif/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:서일페 새 날짜 나왔는지 보기
-TRIGGER:PT9H
+DESCRIPTION:서울일러스트레이션페어
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울일러스트레이션페어
+TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
