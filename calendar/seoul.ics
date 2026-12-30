@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 서울 페스티벌과 덕후 행사
 BEGIN:VEVENT
-UID:seoul-jazz-close-20261229@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:예매 마감: 서울재즈페스티벌
-DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
- m/c/seoul-jazz/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:anisama-seoul-day-20270123@fandom.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270123

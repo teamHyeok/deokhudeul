@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 일본 페스티벌과 덕후 행사
 BEGIN:VEVENT
-UID:comiket-day-20261229@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20270101
-SUMMARY:코믹마켓
-DESCRIPTION:도쿄\nhttps://www.comiket.co.jp/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
- deul.com/c/comiket/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:music-core-japan-close-20270103@fandom.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270103

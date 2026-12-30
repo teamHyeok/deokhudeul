@@ -4,25 +4,14 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 경기도 페스티벌과 덕후 행사
 BEGIN:VEVENT
-UID:hle-fanfest-open-20261229@fandom.gadeul
+UID:mbc-gayo-day-20261231@fandom.gadeul
 DTSTAMP:20261228T000000Z
-DTSTART:20261229T050000Z
-DTEND:20261229T053000Z
-SUMMARY:팬클럽 선예매: HLE 팬페스트
-DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://deokhudeul.com/c/hle-fanfest/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:countdown-close-20261230@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:예매 마감: 카운트다운 판타지
-DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://deokhudeul.com/c/countdown/
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:MBC 가요대제전
+DESCRIPTION:일산 MBC 드림센터\nhttps://program.imbc.com/2026gayo\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://deokhudeul.com/c/mbc-gayo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -34,17 +23,6 @@ SUMMARY:카운트다운 판타지
 DESCRIPTION:고양 킨텍스\nhttps://www.mintpaper.co.kr/festivals/178/n
  otice\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
  \n정리한 쪽: https://deokhudeul.com/c/countdown/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mbc-gayo-day-20261231@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:MBC 가요대제전
-DESCRIPTION:일산 MBC 드림센터\nhttps://program.imbc.com/2026gayo\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://deokhudeul.com/c/mbc-gayo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -4,50 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들
 BEGIN:VEVENT
-UID:seoul-jazz-close-20261229@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:예매 마감: 서울재즈페스티벌
-DESCRIPTION:https://www.seouljazz.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://deokhudeul.co
- m/c/seoul-jazz/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:comiket-day-20261229@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20270101
-SUMMARY:코믹마켓
-DESCRIPTION:도쿄\nhttps://www.comiket.co.jp/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://deokhu
- deul.com/c/comiket/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hle-fanfest-open-20261229@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T050000Z
-DTEND:20261229T053000Z
-SUMMARY:팬클럽 선예매: HLE 팬페스트
-DESCRIPTION:https://nol.yanolja.com/ticket/products/26017885\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://deokhudeul.com/c/hle-fanfest/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:countdown-close-20261230@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:예매 마감: 카운트다운 판타지
-DESCRIPTION:https://www.mintpaper.co.kr/festivals/178/notice\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://deokhudeul.com/c/countdown/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mbc-gayo-day-20261231@fandom.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
