@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:덕후들 시상식
 BEGIN:VEVENT
-UID:mbc-gayo-day-20261231@fandom.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:MBC 가요대제전
-DESCRIPTION:일산 MBC 드림센터\nhttps://program.imbc.com/2026gayo\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://deokhudeul.com/c/mbc-gayo/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:golden-disc-day-20270109@fandom.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270109

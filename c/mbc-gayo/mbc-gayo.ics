@@ -4,24 +4,19 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:MBC 가요대제전
 BEGIN:VEVENT
-UID:mbc-gayo-day-20261231@fandom.gadeul
+UID:mbc-gayo-look-2027@fandom.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:MBC 가요대제전
-DESCRIPTION:일산 MBC 드림센터\nhttps://program.imbc.com/2026gayo\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://deokhudeul.com/c/mbc-gayo/
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:MBC 가요대제전 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.12.16에 예매를 시작했어요.\nhtt
+ ps://program.imbc.com/2026gayo\n정리한 쪽: https://deokhudeul.com/c/
+ mbc-gayo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:MBC 가요대제전
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:MBC 가요대제전
-TRIGGER:-PT14H
+DESCRIPTION:MBC 가요대제전 예매 열렸는지 보기
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
